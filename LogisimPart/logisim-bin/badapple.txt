@@ -1,0 +1,270 @@
+
+/home/marigold/ysyx-workbench/am-kernels/tests/display-test/build/display-test-minirv-logisim.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+00000000 <_start>:
+   0:	00000413          	addi	s0,zero,0
+   4:	000c3137          	lui	sp,0xc3
+   8:	00010113          	addi	sp,sp,0 # c3000 <_end>
+   c:	37c00093          	addi	ra,zero,892
+  10:	000080e7          	jalr	ra,0(ra)
+
+00000014 <main>:
+  14:	fff00613          	addi	a2,zero,-1
+  18:	20000537          	lui	a0,0x20000
+  1c:	00000793          	addi	a5,zero,0
+  20:	1f400313          	addi	t1,zero,500
+  24:	00048737          	lui	a4,0x48
+  28:	60070713          	addi	a4,a4,1536 # 48600 <video_data>
+
+0000002c <beq_2.L11>:
+  2c:	fef12823          	sw	a5,-16(sp)
+  30:	fec12623          	sw	a2,-20(sp)
+  34:	fe812e23          	sw	s0,-4(sp)
+  38:	fe912c23          	sw	s1,-8(sp)
+  3c:	000bb437          	lui	s0,0xbb
+  40:	b0040413          	addi	s0,s0,-1280 # bab00 <_check_same_array>
+  44:	ff014183          	lbu	gp,-16(sp)
+  48:	00340233          	add	tp,s0,gp
+  4c:	00100193          	addi	gp,zero,1
+  50:	00320023          	sb	gp,0(tp) # 0 <_start>
+  54:	fec14183          	lbu	gp,-20(sp)
+  58:	003401b3          	add	gp,s0,gp
+  5c:	00018023          	sb	zero,0(gp)
+  60:	00024183          	lbu	gp,0(tp) # 0 <_start>
+  64:	ff114483          	lbu	s1,-15(sp)
+  68:	00940233          	add	tp,s0,s1
+  6c:	00100493          	addi	s1,zero,1
+  70:	00920023          	sb	s1,0(tp) # 0 <_start>
+  74:	fed14483          	lbu	s1,-19(sp)
+  78:	009404b3          	add	s1,s0,s1
+  7c:	00048023          	sb	zero,0(s1)
+  80:	00024483          	lbu	s1,0(tp) # 0 <_start>
+  84:	009181b3          	add	gp,gp,s1
+  88:	ff214483          	lbu	s1,-14(sp)
+  8c:	00940233          	add	tp,s0,s1
+  90:	00100493          	addi	s1,zero,1
+  94:	00920023          	sb	s1,0(tp) # 0 <_start>
+  98:	fee14483          	lbu	s1,-18(sp)
+  9c:	009404b3          	add	s1,s0,s1
+  a0:	00048023          	sb	zero,0(s1)
+  a4:	00024483          	lbu	s1,0(tp) # 0 <_start>
+  a8:	009181b3          	add	gp,gp,s1
+  ac:	ff314483          	lbu	s1,-13(sp)
+  b0:	00940233          	add	tp,s0,s1
+  b4:	00100493          	addi	s1,zero,1
+  b8:	00920023          	sb	s1,0(tp) # 0 <_start>
+  bc:	fef14483          	lbu	s1,-17(sp)
+  c0:	009404b3          	add	s1,s0,s1
+  c4:	00048023          	sb	zero,0(s1)
+  c8:	00024483          	lbu	s1,0(tp) # 0 <_start>
+  cc:	009181b3          	add	gp,gp,s1
+  d0:	40000213          	addi	tp,zero,1024
+  d4:	00320233          	add	tp,tp,gp
+  d8:	00024203          	lbu	tp,0(tp) # 0 <_start>
+  dc:	ff812483          	lw	s1,-8(sp)
+  e0:	ffc12403          	lw	s0,-4(sp)
+
+000000e4 <slli_11>:
+  e4:	00420233          	add	tp,tp,tp
+  e8:	00420233          	add	tp,tp,tp
+  ec:	00410233          	add	tp,sp,tp
+  f0:	36800193          	addi	gp,zero,872
+  f4:	fe312823          	sw	gp,-16(sp)
+  f8:	10800193          	addi	gp,zero,264
+  fc:	fe312623          	sw	gp,-20(sp)
+ 100:	fec22203          	lw	tp,-20(tp) # ffffffec <_end+0xfff3cfec>
+ 104:	00020067          	jalr	zero,0(tp) # 0 <_start>
+
+00000108 <non_taken_2.L11>:
+ 108:	00472683          	lw	a3,4(a4)
+
+0000010c <slli_14>:
+ 10c:	00f787b3          	add	a5,a5,a5
+ 110:	00f787b3          	add	a5,a5,a5
+ 114:	00f507b3          	add	a5,a0,a5
+ 118:	00d7a023          	sw	a3,0(a5)
+ 11c:	00872783          	lw	a5,8(a4)
+ 120:	00070593          	addi	a1,a4,0
+ 124:	00870713          	addi	a4,a4,8
+
+00000128 <bne_15.L3>:
+ 128:	fef12823          	sw	a5,-16(sp)
+ 12c:	fec12623          	sw	a2,-20(sp)
+ 130:	fe812e23          	sw	s0,-4(sp)
+ 134:	fe912c23          	sw	s1,-8(sp)
+ 138:	000bb437          	lui	s0,0xbb
+ 13c:	b0040413          	addi	s0,s0,-1280 # bab00 <_check_same_array>
+ 140:	ff014183          	lbu	gp,-16(sp)
+ 144:	00340233          	add	tp,s0,gp
+ 148:	00100193          	addi	gp,zero,1
+ 14c:	00320023          	sb	gp,0(tp) # 0 <_start>
+ 150:	fec14183          	lbu	gp,-20(sp)
+ 154:	003401b3          	add	gp,s0,gp
+ 158:	00018023          	sb	zero,0(gp)
+ 15c:	00024183          	lbu	gp,0(tp) # 0 <_start>
+ 160:	ff114483          	lbu	s1,-15(sp)
+ 164:	00940233          	add	tp,s0,s1
+ 168:	00100493          	addi	s1,zero,1
+ 16c:	00920023          	sb	s1,0(tp) # 0 <_start>
+ 170:	fed14483          	lbu	s1,-19(sp)
+ 174:	009404b3          	add	s1,s0,s1
+ 178:	00048023          	sb	zero,0(s1)
+ 17c:	00024483          	lbu	s1,0(tp) # 0 <_start>
+ 180:	009181b3          	add	gp,gp,s1
+ 184:	ff214483          	lbu	s1,-14(sp)
+ 188:	00940233          	add	tp,s0,s1
+ 18c:	00100493          	addi	s1,zero,1
+ 190:	00920023          	sb	s1,0(tp) # 0 <_start>
+ 194:	fee14483          	lbu	s1,-18(sp)
+ 198:	009404b3          	add	s1,s0,s1
+ 19c:	00048023          	sb	zero,0(s1)
+ 1a0:	00024483          	lbu	s1,0(tp) # 0 <_start>
+ 1a4:	009181b3          	add	gp,gp,s1
+ 1a8:	ff314483          	lbu	s1,-13(sp)
+ 1ac:	00940233          	add	tp,s0,s1
+ 1b0:	00100493          	addi	s1,zero,1
+ 1b4:	00920023          	sb	s1,0(tp) # 0 <_start>
+ 1b8:	fef14483          	lbu	s1,-17(sp)
+ 1bc:	009404b3          	add	s1,s0,s1
+ 1c0:	00048023          	sb	zero,0(s1)
+ 1c4:	00024483          	lbu	s1,0(tp) # 0 <_start>
+ 1c8:	009181b3          	add	gp,gp,s1
+ 1cc:	40000213          	addi	tp,zero,1024
+ 1d0:	00320233          	add	tp,tp,gp
+ 1d4:	00024203          	lbu	tp,0(tp) # 0 <_start>
+ 1d8:	ff812483          	lw	s1,-8(sp)
+ 1dc:	ffc12403          	lw	s0,-4(sp)
+
+000001e0 <slli_24>:
+ 1e0:	00420233          	add	tp,tp,tp
+ 1e4:	00420233          	add	tp,tp,tp
+ 1e8:	00410233          	add	tp,sp,tp
+ 1ec:	20400193          	addi	gp,zero,516
+ 1f0:	fe312823          	sw	gp,-16(sp)
+ 1f4:	10800193          	addi	gp,zero,264
+ 1f8:	fe312623          	sw	gp,-20(sp)
+ 1fc:	fec22203          	lw	tp,-20(tp) # ffffffec <_end+0xfff3cfec>
+ 200:	00020067          	jalr	zero,0(tp) # 0 <_start>
+
+00000204 <non_taken_15.L3>:
+ 204:	00c58713          	addi	a4,a1,12
+ 208:	fff30313          	addi	t1,t1,-1
+
+0000020c <beq_27.L4>:
+ 20c:	fe612823          	sw	t1,-16(sp)
+ 210:	fe812e23          	sw	s0,-4(sp)
+ 214:	40800413          	addi	s0,zero,1032
+ 218:	ff014183          	lbu	gp,-16(sp)
+ 21c:	003401b3          	add	gp,s0,gp
+ 220:	0001c183          	lbu	gp,0(gp)
+ 224:	ff114203          	lbu	tp,-15(sp)
+ 228:	00440233          	add	tp,s0,tp
+ 22c:	00024203          	lbu	tp,0(tp) # 0 <_start>
+ 230:	004181b3          	add	gp,gp,tp
+ 234:	ff214203          	lbu	tp,-14(sp)
+ 238:	00440233          	add	tp,s0,tp
+ 23c:	00024203          	lbu	tp,0(tp) # 0 <_start>
+ 240:	004181b3          	add	gp,gp,tp
+ 244:	ff314203          	lbu	tp,-13(sp)
+ 248:	00440233          	add	tp,s0,tp
+ 24c:	00024203          	lbu	tp,0(tp) # 0 <_start>
+ 250:	004181b3          	add	gp,gp,tp
+ 254:	40000213          	addi	tp,zero,1024
+ 258:	00320233          	add	tp,tp,gp
+ 25c:	00024203          	lbu	tp,0(tp) # 0 <_start>
+ 260:	ffc12403          	lw	s0,-4(sp)
+
+00000264 <slli_36>:
+ 264:	00420233          	add	tp,tp,tp
+ 268:	00420233          	add	tp,tp,tp
+ 26c:	00410233          	add	tp,sp,tp
+ 270:	01c00193          	addi	gp,zero,28
+ 274:	fe312823          	sw	gp,-16(sp)
+ 278:	28800193          	addi	gp,zero,648
+ 27c:	fe312623          	sw	gp,-20(sp)
+ 280:	fec22203          	lw	tp,-20(tp) # ffffffec <_end+0xfff3cfec>
+ 284:	00020067          	jalr	zero,0(tp) # 0 <_start>
+
+00000288 <non_taken_27.L4>:
+ 288:	00072783          	lw	a5,0(a4)
+
+0000028c <bne_39.L3>:
+ 28c:	fef12823          	sw	a5,-16(sp)
+ 290:	fec12623          	sw	a2,-20(sp)
+ 294:	fe812e23          	sw	s0,-4(sp)
+ 298:	fe912c23          	sw	s1,-8(sp)
+ 29c:	000bb437          	lui	s0,0xbb
+ 2a0:	b0040413          	addi	s0,s0,-1280 # bab00 <_check_same_array>
+ 2a4:	ff014183          	lbu	gp,-16(sp)
+ 2a8:	00340233          	add	tp,s0,gp
+ 2ac:	00100193          	addi	gp,zero,1
+ 2b0:	00320023          	sb	gp,0(tp) # 0 <_start>
+ 2b4:	fec14183          	lbu	gp,-20(sp)
+ 2b8:	003401b3          	add	gp,s0,gp
+ 2bc:	00018023          	sb	zero,0(gp)
+ 2c0:	00024183          	lbu	gp,0(tp) # 0 <_start>
+ 2c4:	ff114483          	lbu	s1,-15(sp)
+ 2c8:	00940233          	add	tp,s0,s1
+ 2cc:	00100493          	addi	s1,zero,1
+ 2d0:	00920023          	sb	s1,0(tp) # 0 <_start>
+ 2d4:	fed14483          	lbu	s1,-19(sp)
+ 2d8:	009404b3          	add	s1,s0,s1
+ 2dc:	00048023          	sb	zero,0(s1)
+ 2e0:	00024483          	lbu	s1,0(tp) # 0 <_start>
+ 2e4:	009181b3          	add	gp,gp,s1
+ 2e8:	ff214483          	lbu	s1,-14(sp)
+ 2ec:	00940233          	add	tp,s0,s1
+ 2f0:	00100493          	addi	s1,zero,1
+ 2f4:	00920023          	sb	s1,0(tp) # 0 <_start>
+ 2f8:	fee14483          	lbu	s1,-18(sp)
+ 2fc:	009404b3          	add	s1,s0,s1
+ 300:	00048023          	sb	zero,0(s1)
+ 304:	00024483          	lbu	s1,0(tp) # 0 <_start>
+ 308:	009181b3          	add	gp,gp,s1
+ 30c:	ff314483          	lbu	s1,-13(sp)
+ 310:	00940233          	add	tp,s0,s1
+ 314:	00100493          	addi	s1,zero,1
+ 318:	00920023          	sb	s1,0(tp) # 0 <_start>
+ 31c:	fef14483          	lbu	s1,-17(sp)
+ 320:	009404b3          	add	s1,s0,s1
+ 324:	00048023          	sb	zero,0(s1)
+ 328:	00024483          	lbu	s1,0(tp) # 0 <_start>
+ 32c:	009181b3          	add	gp,gp,s1
+ 330:	40000213          	addi	tp,zero,1024
+ 334:	00320233          	add	tp,tp,gp
+ 338:	00024203          	lbu	tp,0(tp) # 0 <_start>
+ 33c:	ff812483          	lw	s1,-8(sp)
+ 340:	ffc12403          	lw	s0,-4(sp)
+
+00000344 <slli_48>:
+ 344:	00420233          	add	tp,tp,tp
+ 348:	00420233          	add	tp,tp,tp
+ 34c:	00410233          	add	tp,sp,tp
+ 350:	36800193          	addi	gp,zero,872
+ 354:	fe312823          	sw	gp,-16(sp)
+ 358:	10800193          	addi	gp,zero,264
+ 35c:	fe312623          	sw	gp,-20(sp)
+ 360:	fec22203          	lw	tp,-20(tp) # ffffffec <_end+0xfff3cfec>
+ 364:	00020067          	jalr	zero,0(tp) # 0 <_start>
+
+00000368 <non_taken_39.L3>:
+ 368:	00470713          	addi	a4,a4,4
+ 36c:	20800213          	addi	tp,zero,520
+ 370:	00020067          	jalr	zero,0(tp) # 0 <_start>
+
+00000374 <halt>:
+ 374:	37400213          	addi	tp,zero,884
+ 378:	00020067          	jalr	zero,0(tp) # 0 <_start>
+
+0000037c <_trm_init>:
+ 37c:	ff410113          	addi	sp,sp,-12
+ 380:	000bb537          	lui	a0,0xbb
+ 384:	a4050513          	addi	a0,a0,-1472 # baa40 <video_data+0x72440>
+ 388:	00112423          	sw	ra,8(sp)
+ 38c:	01400093          	addi	ra,zero,20
+ 390:	000080e7          	jalr	ra,0(ra)
+ 394:	37400093          	addi	ra,zero,884
+ 398:	000080e7          	jalr	ra,0(ra)

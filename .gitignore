@@ -1,0 +1,13 @@
+计算机组成原理课程实验/
+考试/
+LogisimPart/false/
+*.pdf
+*.jpg
+*.png
+*.docx
+
+VerilogPart/riscvlab/abstract-machine
+VerilogPart/riscvlab/am-kernels
+VerilogPart/riscvlab/fcemu-am
+VerilogPart/riscvlab/riscv32-nemu-interpreter-so
+VerilogPart/riscvlab/npc/obj_dir
